@@ -1,0 +1,17 @@
+# Owner preference: opt out of specified AI training uses.
+# Standard search crawlers are not disallowed by this file.
+# Voluntary crawler directives; not an access control.
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: *
+Allow: /
